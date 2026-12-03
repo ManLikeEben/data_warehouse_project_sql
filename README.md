@@ -41,4 +41,4 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 
 ## 🌟 About Me
 
-Hi there! My name is **Olatunya Ebenezer Oluwajuwon**. I'm Data Engineer dedicated to building efficient data workflows, unlocking key business insights, and bridging the gap between analytics and data infrastructure.
+Hi there! My name is **Olatunya Ebenezer Oluwajuwon**. I'm a Data Engineer dedicated to building efficient data workflows, unlocking key business insights, and bridging the gap between analytics and data infrastructure.
